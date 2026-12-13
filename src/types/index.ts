@@ -4,3 +4,37 @@ export interface IApi {
     get<T extends object>(uri: string): Promise<T>;
     post<T extends object>(uri: string, data: object, method?: ApiPostMethods): Promise<T>;
 }
+
+export interface Item {
+    id: string;
+    description: string;
+    image: string;
+    title: string;
+    category: string;
+    price: number | null;
+}
+
+export interface Buyer {
+    payment: 'card' | 'cash' | '';
+    email: string;
+    phone: string;
+    address: string;
+}
+
+// Данные каталога, полученные с сервера
+export interface ProductList {
+    total: number;
+    items: Item[];
+}
+
+// Данные заказа, отправляемые на сервер
+export interface Order extends Buyer {
+    total: number;
+    items: string[];
+}
+
+// Ответ сервера после оформления заказа (описывает подтверждение покупки от сервера)
+export interface OrderResult {
+    id: string;
+    total: number;
+}
