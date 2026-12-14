@@ -1,4 +1,4 @@
-import { IApi, ProductList, Order, OrderResult } from '../../types/index';
+import { IApi, ProductList, Order, OrderResult } from '../types/index';
 
 export class ApiShop {
     protected api: IApi;

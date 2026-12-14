@@ -1,7 +1,7 @@
 import { Item } from '../../types/index';
 
 export class ShoppingCart {
-    items: Item[] = [];
+    private items: Item[] = [];
 
     // Добавляем товар в корзину
     addItem(item: Item): void {

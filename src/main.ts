@@ -5,7 +5,7 @@ import { ShoppingCart } from './components/Models/ShoppingCart';
 import { BuyerData } from './components/Models/BuyerData';
 import { apiProducts } from './utils/data';
 import { Api } from './components/base/Api';
-import { ApiShop } from './components/base/ApiShop';
+import { ApiShop } from './components/ApiShop';
 import { API_URL } from './utils/constants';
 
 const api = new Api(API_URL);

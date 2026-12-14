@@ -14,12 +14,16 @@ export interface Item {
     price: number | null;
 }
 
+export type TPayment = 'card' | 'cash' | '';
+
 export interface Buyer {
-    payment: 'card' | 'cash' | '';
+    payment: TPayment;
     email: string;
     phone: string;
     address: string;
 }
+
+export type TValidate = Partial<Record<keyof Buyer, string>>;
 
 // Данные каталога, полученные с сервера
 export interface ProductList {

@@ -1,10 +1,10 @@
-import { Buyer } from '../../types/index';
+import { Buyer, TPayment, TValidate } from '../../types/index';
 
 export class BuyerData {
-    payment: 'card' | 'cash' | '' = '';
-    email: string = '';
-    phone: string = '';
-    address: string = '';
+    private payment: TPayment = '';
+    private email: string = '';
+    private phone: string = '';
+    private address: string = '';
 
     // Сохраняем данные покупателя
     setData(data: Partial<Buyer>): void {
@@ -30,8 +30,8 @@ export class BuyerData {
     }
 
     // Проверка данных покупателя
-    validate(): Partial<Record<keyof Buyer, string>> {
-        const errors: Partial<Record<keyof Buyer, string>> = {};
+    validate(): TValidate {
+        const errors: TValidate = {};
 
         if (!this.payment) {
             errors.payment = 'Выберите способ оплаты';

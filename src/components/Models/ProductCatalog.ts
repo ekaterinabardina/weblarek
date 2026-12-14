@@ -1,8 +1,8 @@
 import { Item } from '../../types/index';
 
 export class ProductCatalog {
-    itemsArray: Item[] = [];
-    itemCard: Item | null = null;
+    private itemsArray: Item[] = [];
+    private itemCard: Item | null = null;
 
     // Сохраняем массив товаров в каталоге
     setItemsArray(items: Item[]): void {
